@@ -12,11 +12,11 @@
         <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
         
         <link rel="stylesheet" href="styles/siteplan.css">
-        <script src="scripts/filtered-temples.js" defer></script>
     </head>
     <body>
         <header>
             <div class="logo">Taste Haven</div>
+            <img src="images/hero-logo.jpg" alt="taste logo">
             <nav>
                 <ul>
                     <li><a href="#menu">Menu</a></li>
@@ -28,15 +28,41 @@
         </header>
         <main>
             <section class="hero" role="banner" aria-label="Featured dish or restaurant ambiance">
-                Welcome to Taste Haven
+                <picture>
+                    <source srcset="images/hero-large.webp" media="(min-width: 1024px)">
+                    <source srcset="images/hero-medium.webp" media="(min-width: 600px)">
+                    <img src="images/hero-small.webp" alt="A cozy dining area at Taste Haven" class="hero-img">
+                </picture>
+                <div class="hero-text">Welcome to Taste Haven</div>
             </section>
+
+            <section id="site-purpose" class="site-purpose" aria-labelledby="purpose-heading">
+                <h2 id="purpose-heading">Site Purpose</h2>
+                <p>
+                    Taste Haven aims to provide an online hub for customers to explore the restaurant’s menu, learn about special offers and events, find location and contact information, and easily make reservations or place orders for takeout/delivery. The website enhances customer engagement by showcasing the restaurant’s unique ambiance and cuisine, supporting both dine-in and online services.
+                </p>
+            </section>
+            <section id="scenarios" class="scenarios" aria-labelledby="scenarios-heading">
+                <h2 id="scenarios-heading">User Scenarios</h2>
+                <ul>
+                    <li>
+                        <strong>“What are today’s specials and where can I view the full menu online?”</strong><br />
+                        This drives the need for an updated specials section and a clear, easy-to-navigate menu page.
+                    </li>
+                    <li>
+                        <strong>“How can I make a reservation or place an order for pickup?”</strong><br />
+                        This calls for a simple, intuitive reservation and ordering system accessible via the homepage.
+                    </li>
+                </ul>
+            </section>
+
 
             <nav class="quick-buttons" aria-label="Quick navigation links">
                 <a href="#menu">View Menu</a>
                 <a href="#reservations">Make a Reservation</a>
                 <a href="#contact">Contact Us</a>
             </nav>
-
+            
             <section id="specials" class="specials" aria-labelledby="specials-heading">
                 <h2 id="specials-heading">Today's Specials</h2>
                 <div class="specials-list">
