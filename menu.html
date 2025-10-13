@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>WDD 131-Dynamic Web Fundamentals-siteplan(project)-Chinweuba Ugwu</title>
+        <meta name="description" content="WDD 131-Dynamic Web Fundamentals-Chinweuba Ugwu">
+        <meta name="author" content="Chinweuba Ugwu">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+        
+        <link rel="stylesheet" href="styles/siteplan.css">
+        <script src="scripts/menu.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div class="logo">Taste Haven</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="reservation.html">Reservations</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Our Menu</h1>
+            <nav aria-label="Menu Categories">
+                <ul class="menu-categories">
+                    <li><button data-category="all" class="active">All</button></li>
+                    <li><button data-category="appetizers">Appetizers</button></li>
+                    <li><button data-category="main-course">Main Course</button></li>
+                    <li><button data-category="desserts">Desserts</button></li>
+                    <li><button data-category="drinks">Drinks</button></li>
+                </ul>
+            </nav>
+            <section id="menu-items" aria-live="polite">
+                <article class="menu-item" data-category="appetizers">
+                    <h2>Bruschetta</h2>
+                    <img src="images/bruschetta.jpg" alt="Grilled bread topped with diced tomatoes, garlic, and basil." loading="lazy">
+                    <p>Grilled bread topped with diced tomatoes, garlic, and basil.</p>
+                    <p class="price">$7.50</p>
+                </article>
+                
+                <article class="menu-item" data-category="main-course">
+                    <h2>Grilled Salmon</h2>
+                    <img src="images/grilled-salmon.jpg" alt="Grilled Salmon with lemon butter sauce" loading="lazy">
+                    <p>Fresh salmon with lemon butter sauce and seasonal vegetables.</p>
+                    <p class="price">$18.00</p>
+                </article>
+
+                <article class="menu-item" data-category="desserts">
+                    <h2>Chocolate Lava Cake</h2>
+                    <img src="images/chocolate-Lava-Cake.jpg" alt="Grilled Salmon with lemon butter sauce" loading="lazy">
+                    <p>Warm chocolate cake with a gooey center served with vanilla ice cream.</p>
+                    <p class="price">$8.00</p>
+                </article>
+
+                <article class="menu-item" data-category="drinks">
+                    <h2>Fresh Lemonade</h2>
+                    <img src="images/fresh-Lemonade.jpg" alt="Grilled Salmon with lemon butter sauce" loading="lazy">
+                    <p>House-made lemonade with fresh lemons and a hint of mint.</p>
+                    <p class="price">$4.00</p>
+                </article>
+            </section>
+        </main>
+        <footer>
+            <address>
+                123 Flavor Street, Foodville, FV 45678<br />
+                Phone: (123) 456-7890<br />
+                Email: <a href="mailto:info@tastehaven.com">info@tastehaven.com</a>
+            </address>
+            <p>Follow us on 
+                <a href="#">Facebook</a>, 
+                <a href="#">Instagram</a>, 
+                <a href="#">Twitter</a>
+            </p>
+        </footer>
+    </body>
+</html>
